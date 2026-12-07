@@ -105,7 +105,7 @@ left sidebar) to make the changes for you. For example:
 Things to personalize:
 
 - [ ] Your name, replacing it everywhere it appears.
-- [ ] Your own header/banner image, replacing `images/header.jpg`.
+- [ ] Your own header/banner image, replacing `images/site/background.jpg`.
 - [ ] Your LinkedIn and GitHub links in `index.html`'s social box.
 - [ ] Confirm you have the rights to publish any images you use — swap out
       any placeholder/stock images that aren't yours.
@@ -201,7 +201,7 @@ theme.css           Colors/fonts used by both stylesheets, in one place
 template.html       Starting point for a new activity or project page
 activityNN.html     One in-class activity's page (e.g. activity01.html)
 projectNN.html      One project's page (e.g. project01.html)
-images/             All images, named to match their page (e.g. project04.png)
+images/             All images, one folder per page (e.g. images/project04/hero.jpg)
 ```
 
 Each activity/project gets **one card** on the home page (image, title,
@@ -215,7 +215,7 @@ The easiest way is to ask your AI assistant. Something like:
 
 > Add a new project page for "Project 4: <name>". Here's my description:
 > [*a paragraph about what I built and learned*]. My hero image is
-> `images/project04.png`. Follow the pattern in AGENTS.md.
+> `images/project04/hero.jpg`. Follow the pattern in AGENTS.md.
 
 Under the hood, that means: copy `template.html` to `project04.html`, fill
 in the image/title/description, delete whichever optional blocks (gallery,

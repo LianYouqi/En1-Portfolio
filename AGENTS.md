@@ -111,9 +111,12 @@ theme.css           Shared color/font variables, imported by both CSS files
 template.html       Copy this to start a new activity or project page
 activityNN.html     One in-class activity's detail page (NN = 01, 02, ...)
 projectNN.html      One project's detail page (NN = 01, 02, ...)
-images/             All images. Named to match their page, e.g.
-                    images/project04.png is the card/hero image for
-                    project04.html
+images/             All images, one subfolder per page:
+  activityNN/       Images for activityNN.html
+  projectNN/        Images for projectNN.html, e.g. images/project04/hero.jpg
+                    is the hero (and home-page card) image for project04.html
+  site/             Site-wide images (home-page background)
+  template/         Placeholder images used only by template.html
 ```
 
 Numbers are always two digits (`01`, not `1`) so filenames sort correctly.
@@ -138,11 +141,11 @@ When the student asks to add a new activity or project:
    project04.html
    ```
 
-3. Add the page's hero image to `images/`, following the existing naming
-   convention, for example:
+3. Create the page's image folder and add its hero image there, following
+   the image naming convention (see "Images and media"), for example:
 
    ```text
-   images/project04.png
+   images/project04/hero.jpg
    ```
 
    Point the `proj-img-container img` element at that image.
@@ -262,7 +265,17 @@ Do not create a new reusable block solely for a one-time cosmetic variation.
 
 ## Images and media
 
-Follow the existing `images/` organization and naming conventions.
+Follow the existing `images/` organization and naming conventions:
+
+- Each page's images live in its own folder: `images/activityNN/` or
+  `images/projectNN/`.
+- `hero.<ext>` is the page's top image, and also its home-page card image.
+- `card.<ext>` exists only when the home-page card uses a different image
+  from the page hero.
+- Every other image gets a short, descriptive, lowercase, hyphenated name,
+  e.g. `iteration-1.jpg`, `final-design-top-view.jpg`.
+- No spaces, capital letters, or `#` in filenames. Use `.jpg` for JPEG
+  photos and `.png` for PNG images.
 
 Use relative paths.
 

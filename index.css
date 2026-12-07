@@ -69,7 +69,7 @@ body {
     align-items: center;
     padding: 6rem 10% 2rem;
     color: var(--color-text-on-dark);
-    background: linear-gradient(135deg, var(--color-bg-overlay), rgba(18, 63, 80, 0.35)), url("./images/Background.jpg") no-repeat center/cover;
+    background: linear-gradient(135deg, var(--color-bg-overlay), rgba(18, 63, 80, 0.35)), url("./images/site/background.jpg") no-repeat center/cover;
 }
 
 .home-content {
